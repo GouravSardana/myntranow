@@ -1,0 +1,22 @@
+{
+  "name": "myntranow",
+  "version": "1.0.0",
+  "description": "MyntraNow - Premium Domain for Sale",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "deploy": "netlify deploy --prod --dir=."
+  },
+  "keywords": [
+    "myntranow",
+    "domain",
+    "sale",
+    "myntra",
+    "fashion",
+    "ecommerce"
+  ],
+  "author": "Domain Owner",
+  "license": "MIT",
+  "devDependencies": {},
+  "dependencies": {}
+}
